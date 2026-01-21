@@ -1,3 +1,3 @@
 #!/bin/bash
-find . -name '*.rst' -type f -exec aspell check {} \;
+find . -type f ( -name '*.rst' -o -name '*.txt' -o -name '*.md' \) -exec aspell check {};
 
